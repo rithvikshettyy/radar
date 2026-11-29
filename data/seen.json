@@ -7739,7 +7739,7 @@
     "firstSeen": "2026-10-29T17:14:36.805Z"
   },
   "luma-discover:x1ljxw": {
-    "remindedForDeadline": false,
+    "remindedForDeadline": true,
     "firstSeen": "2026-10-29T22:17:35.942Z"
   },
   "luma-discover:vdjz5b": {
@@ -7867,7 +7867,7 @@
     "firstSeen": "2026-11-01T08:31:35.905Z"
   },
   "luma-discover:q99vyp": {
-    "remindedForDeadline": false,
+    "remindedForDeadline": true,
     "firstSeen": "2026-11-01T08:31:35.905Z"
   },
   "search:clxih8": {
@@ -9587,7 +9587,7 @@
     "firstSeen": "2026-11-20T16:44:03.540Z"
   },
   "luma-discover:1n3pop": {
-    "remindedForDeadline": false,
+    "remindedForDeadline": true,
     "firstSeen": "2026-11-20T16:44:03.540Z"
   },
   "search:1fbb88r": {
@@ -12909,5 +12909,145 @@
   "search:14pobcg": {
     "remindedForDeadline": false,
     "firstSeen": "2026-11-29T02:54:11.745Z"
+  },
+  "devpost:1terqfw": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "luma-discover:p4sv1i": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "luma-discover:12nkk5e": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "luma-discover:16hlgmn": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "luma-discover:10i3xsp": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "luma-discover:hepvfk": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "luma-discover:2rm07k": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1dotg6b": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:2lky0d": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:jnyp3x": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:oe900l": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1yej5jy": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:ta5loy": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:xqhsqi": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1vew22o": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1yr1m6v": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1xu394v": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1yuv4xw": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:hgv01j": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1v595fm": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1s6j47o": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:sjz4f": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:12w17sr": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:11svj7z": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1ua96iq": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1uq8ert": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:148iz8t": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:13cq31m": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:cymool": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:dzzgab": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:15nxm2b": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:64260f": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1gg2df2": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:1g0b5ui": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
+  },
+  "search:3pb5ba": {
+    "remindedForDeadline": false,
+    "firstSeen": "2026-11-29T11:20:51.069Z"
   }
 }
